@@ -1,0 +1,1001 @@
+Movie ,Genre,Rating
+The Shawshank Redemption,Drama,9.3
+The Godfather,"Crime, Drama",9.2
+The Dark Knight,"Action, Crime, Drama",9
+The Godfather: Part II,"Crime, Drama",9
+12 Angry Men,"Crime, Drama",9
+The Lord of the Rings: The Return of the King,"Action, Adventure, Drama",8.9
+Pulp Fiction,"Crime, Drama",8.9
+Schindler's List,"Biography, Drama, History",8.9
+Inception,"Action, Adventure, Sci-Fi",8.8
+Fight Club,Drama,8.8
+The Lord of the Rings: The Fellowship of the Ring,"Action, Adventure, Drama",8.8
+Forrest Gump,"Drama, Romance",8.8
+"Il buono, il brutto, il cattivo",Western,8.8
+The Lord of the Rings: The Two Towers,"Action, Adventure, Drama",8.7
+The Matrix,"Action, Sci-Fi",8.7
+Goodfellas,"Biography, Crime, Drama",8.7
+Star Wars: Episode V - The Empire Strikes Back,"Action, Adventure, Fantasy",8.7
+One Flew Over the Cuckoo's Nest,Drama,8.7
+Hamilton,"Biography, Drama, History",8.6
+Gisaengchung,"Comedy, Drama, Thriller",8.6
+Soorarai Pottru,Drama,8.6
+Interstellar,"Adventure, Drama, Sci-Fi",8.6
+Cidade de Deus,"Crime, Drama",8.6
+Sen to Chihiro no kamikakushi,"Animation, Adventure, Family",8.6
+Saving Private Ryan,"Drama, War",8.6
+The Green Mile,"Crime, Drama, Fantasy",8.6
+La vita è bella,"Comedy, Drama, Romance",8.6
+Se7en,"Crime, Drama, Mystery",8.6
+The Silence of the Lambs,"Crime, Drama, Thriller",8.6
+Star Wars,"Action, Adventure, Fantasy",8.6
+Seppuku,"Action, Drama, Mystery",8.6
+Shichinin no samurai,"Action, Adventure, Drama",8.6
+It's a Wonderful Life,"Drama, Family, Fantasy",8.6
+Joker,"Crime, Drama, Thriller",8.5
+Whiplash,"Drama, Music",8.5
+The Intouchables,"Biography, Comedy, Drama",8.5
+The Prestige,"Drama, Mystery, Sci-Fi",8.5
+The Departed,"Crime, Drama, Thriller",8.5
+The Pianist,"Biography, Drama, Music",8.5
+Gladiator,"Action, Adventure, Drama",8.5
+American History X,Drama,8.5
+The Usual Suspects,"Crime, Mystery, Thriller",8.5
+Léon,"Action, Crime, Drama",8.5
+The Lion King,"Animation, Adventure, Drama",8.5
+Terminator 2: Judgment Day,"Action, Sci-Fi",8.5
+Nuovo Cinema Paradiso,"Drama, Romance",8.5
+Hotaru no haka,"Animation, Drama, War",8.5
+Back to the Future,"Adventure, Comedy, Sci-Fi",8.5
+Once Upon a Time in the West,Western,8.5
+Psycho,"Horror, Mystery, Thriller",8.5
+Casablanca,"Drama, Romance, War",8.5
+Modern Times,"Comedy, Drama, Family",8.5
+City Lights,"Comedy, Drama, Romance",8.5
+Capharnaüm,Drama,8.4
+Ayla: The Daughter of War,"Biography, Drama, History",8.4
+Vikram Vedha,"Action, Crime, Drama",8.4
+Kimi no na wa.,"Animation, Drama, Fantasy",8.4
+Dangal,"Action, Biography, Drama",8.4
+Spider-Man: Into the Spider-Verse,"Animation, Action, Adventure",8.4
+Avengers: Endgame,"Action, Adventure, Drama",8.4
+Avengers: Infinity War,"Action, Adventure, Sci-Fi",8.4
+Coco,"Animation, Adventure, Family",8.4
+Django Unchained,"Drama, Western",8.4
+The Dark Knight Rises,"Action, Adventure",8.4
+3 Idiots,"Comedy, Drama",8.4
+Taare Zameen Par,"Drama, Family",8.4
+WALL·E,"Animation, Adventure, Family",8.4
+The Lives of Others,"Drama, Mystery, Thriller",8.4
+Oldeuboi,"Action, Drama, Mystery",8.4
+Memento,"Mystery, Thriller",8.4
+Mononoke-hime,"Animation, Action, Adventure",8.4
+Once Upon a Time in America,"Crime, Drama",8.4
+Raiders of the Lost Ark,"Action, Adventure",8.4
+The Shining,"Drama, Horror",8.4
+Apocalypse Now,"Drama, Mystery, War",8.4
+Alien,"Horror, Sci-Fi",8.4
+Anand,"Drama, Musical",8.4
+Tengoku to jigoku,"Crime, Drama, Mystery",8.4
+Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb,Comedy,8.4
+Witness for the Prosecution,"Crime, Drama, Mystery",8.4
+Paths of Glory,"Drama, War",8.4
+Rear Window,"Mystery, Thriller",8.4
+Sunset Blvd.,"Drama, Film-Noir",8.4
+The Great Dictator,"Comedy, Drama, War",8.4
+1917,"Drama, Thriller, War",8.3
+Tumbbad,"Drama, Fantasy, Horror",8.3
+Andhadhun,"Crime, Drama, Music",8.3
+Drishyam,"Crime, Drama, Thriller",8.3
+Jagten,Drama,8.3
+Jodaeiye Nader az Simin,Drama,8.3
+Incendies,"Drama, Mystery, War",8.3
+Miracle in cell NO.7,Drama,8.3
+Babam ve Oglum,"Drama, Family",8.3
+Inglourious Basterds,"Adventure, Drama, War",8.3
+Eternal Sunshine of the Spotless Mind,"Drama, Romance, Sci-Fi",8.3
+Amélie,"Comedy, Romance",8.3
+Snatch,"Comedy, Crime",8.3
+Requiem for a Dream,Drama,8.3
+American Beauty,Drama,8.3
+Good Will Hunting,"Drama, Romance",8.3
+Bacheha-Ye aseman,"Drama, Family, Sport",8.3
+Toy Story,"Animation, Adventure, Comedy",8.3
+Braveheart,"Biography, Drama, History",8.3
+Reservoir Dogs,"Crime, Drama, Thriller",8.3
+Full Metal Jacket,"Drama, War",8.3
+Idi i smotri,"Drama, Thriller, War",8.3
+Aliens,"Action, Adventure, Sci-Fi",8.3
+Amadeus,"Biography, Drama, History",8.3
+Scarface,"Crime, Drama",8.3
+Star Wars: Episode VI - Return of the Jedi,"Action, Adventure, Fantasy",8.3
+Das Boot,"Adventure, Drama, Thriller",8.3
+Taxi Driver,"Crime, Drama",8.3
+The Sting,"Comedy, Crime, Drama",8.3
+A Clockwork Orange,"Crime, Drama, Sci-Fi",8.3
+2001: A Space Odyssey,"Adventure, Sci-Fi",8.3
+Per qualche dollaro in più,Western,8.3
+Lawrence of Arabia,"Adventure, Biography, Drama",8.3
+The Apartment,"Comedy, Drama, Romance",8.3
+North by Northwest,"Adventure, Mystery, Thriller",8.3
+Vertigo,"Mystery, Romance, Thriller",8.3
+Singin' in the Rain,"Comedy, Musical, Romance",8.3
+Ikiru,Drama,8.3
+Ladri di biciclette,Drama,8.3
+Double Indemnity,"Crime, Drama, Film-Noir",8.3
+Citizen Kane,"Drama, Mystery",8.3
+M - Eine Stadt sucht einen Mörder,"Crime, Mystery, Thriller",8.3
+Metropolis,"Drama, Sci-Fi",8.3
+The Kid,"Comedy, Drama, Family",8.3
+Chhichhore,"Comedy, Drama",8.2
+Uri: The Surgical Strike,"Action, Drama, War",8.2
+K.G.F: Chapter 1,"Action, Drama",8.2
+Green Book,"Biography, Comedy, Drama",8.2
+"Three Billboards Outside Ebbing, Missouri","Comedy, Crime, Drama",8.2
+Talvar,"Crime, Drama, Mystery",8.2
+Baahubali 2: The Conclusion,"Action, Drama",8.2
+Klaus,"Animation, Adventure, Comedy",8.2
+Drishyam,"Crime, Drama, Mystery",8.2
+Queen,"Adventure, Comedy, Drama",8.2
+Mandariinid,"Drama, War",8.2
+Bhaag Milkha Bhaag,"Biography, Drama, Sport",8.2
+Gangs of Wasseypur,"Action, Comedy, Crime",8.2
+Udaan,Drama,8.2
+Paan Singh Tomar,"Action, Biography, Crime",8.2
+El secreto de sus ojos,"Drama, Mystery, Romance",8.2
+Warrior,"Action, Drama, Sport",8.2
+Shutter Island,"Mystery, Thriller",8.2
+Up,"Animation, Adventure, Comedy",8.2
+The Wolf of Wall Street,"Biography, Crime, Drama",8.2
+Chak De! India,"Drama, Family, Sport",8.2
+There Will Be Blood,Drama,8.2
+Pan's Labyrinth,"Drama, Fantasy, War",8.2
+Toy Story 3,"Animation, Adventure, Comedy",8.2
+V for Vendetta,"Action, Drama, Sci-Fi",8.2
+Rang De Basanti,"Comedy, Crime, Drama",8.2
+Black,Drama,8.2
+Batman Begins,"Action, Adventure",8.2
+"Swades: We, the People",Drama,8.2
+Der Untergang,"Biography, Drama, History",8.2
+Hauru no ugoku shiro,"Animation, Adventure, Family",8.2
+A Beautiful Mind,"Biography, Drama",8.2
+Hera Pheri,"Action, Comedy, Crime",8.2
+"Lock, Stock and Two Smoking Barrels","Action, Comedy, Crime",8.2
+L.A. Confidential,"Crime, Drama, Mystery",8.2
+Eskiya,"Crime, Drama, Thriller",8.2
+Heat,"Crime, Drama, Thriller",8.2
+Casino,"Crime, Drama",8.2
+Andaz Apna Apna,"Action, Comedy, Romance",8.2
+Unforgiven,"Drama, Western",8.2
+Indiana Jones and the Last Crusade,"Action, Adventure",8.2
+Dom za vesanje,"Comedy, Crime, Drama",8.2
+Tonari no Totoro,"Animation, Family, Fantasy",8.2
+Die Hard,"Action, Thriller",8.2
+Ran,"Action, Drama, War",8.2
+Raging Bull,"Biography, Drama, Sport",8.2
+Stalker,"Drama, Sci-Fi",8.2
+Höstsonaten,"Drama, Music",8.2
+The Message,"Biography, Drama, History",8.2
+Sholay,"Action, Adventure, Comedy",8.2
+Monty Python and the Holy Grail,"Adventure, Comedy, Fantasy",8.2
+The Great Escape,"Adventure, Drama, History",8.2
+To Kill a Mockingbird,"Crime, Drama",8.2
+Yôjinbô,"Action, Drama, Thriller",8.2
+Judgment at Nuremberg,"Drama, War",8.2
+Some Like It Hot,"Comedy, Music, Romance",8.2
+Smultronstället,"Drama, Romance",8.2
+Det sjunde inseglet,"Drama, Fantasy, History",8.2
+Du rififi chez les hommes,"Crime, Drama, Thriller",8.2
+Dial M for Murder,"Crime, Thriller",8.2
+Tôkyô monogatari,Drama,8.2
+Rashômon,"Crime, Drama, Mystery",8.2
+All About Eve,Drama,8.2
+The Treasure of the Sierra Madre,"Adventure, Drama, Western",8.2
+To Be or Not to Be,"Comedy, War",8.2
+The Gold Rush,"Adventure, Comedy, Drama",8.2
+Sherlock Jr.,"Action, Comedy, Romance",8.2
+Portrait de la jeune fille en feu,"Drama, Romance",8.1
+Pink,"Drama, Thriller",8.1
+Koe no katachi,"Animation, Drama, Family",8.1
+Contratiempo,"Crime, Drama, Mystery",8.1
+Ah-ga-ssi,"Drama, Romance, Thriller",8.1
+Mommy,Drama,8.1
+Haider,"Action, Crime, Drama",8.1
+Logan,"Action, Drama, Sci-Fi",8.1
+Room,"Drama, Thriller",8.1
+Relatos salvajes,"Comedy, Drama, Thriller",8.1
+Soul,"Animation, Adventure, Comedy",8.1
+Kis Uykusu,Drama,8.1
+PK,"Comedy, Drama, Musical",8.1
+OMG: Oh My God!,"Comedy, Drama, Fantasy",8.1
+The Grand Budapest Hotel,"Adventure, Comedy, Crime",8.1
+Gone Girl,"Drama, Mystery, Thriller",8.1
+Ôkami kodomo no Ame to Yuki,"Animation, Drama, Fantasy",8.1
+Hacksaw Ridge,"Biography, Drama, History",8.1
+Inside Out,"Animation, Adventure, Comedy",8.1
+Barfi!,"Comedy, Drama, Romance",8.1
+12 Years a Slave,"Biography, Drama, History",8.1
+Rush,"Action, Biography, Drama",8.1
+Ford v Ferrari,"Action, Biography, Drama",8.1
+Spotlight,"Biography, Crime, Drama",8.1
+Song of the Sea,"Animation, Adventure, Drama",8.1
+Kahaani,"Mystery, Thriller",8.1
+Zindagi Na Milegi Dobara,"Comedy, Drama",8.1
+Prisoners,"Crime, Drama, Mystery",8.1
+Mad Max: Fury Road,"Action, Adventure, Sci-Fi",8.1
+A Wednesday,"Action, Crime, Drama",8.1
+Gran Torino,Drama,8.1
+Harry Potter and the Deathly Hallows: Part 2,"Adventure, Drama, Fantasy",8.1
+Okuribito,"Drama, Music",8.1
+Hachi: A Dog's Tale,"Biography, Drama, Family",8.1
+Mary and Max,"Animation, Comedy, Drama",8.1
+How to Train Your Dragon,"Animation, Action, Adventure",8.1
+Into the Wild,"Adventure, Biography, Drama",8.1
+No Country for Old Men,"Crime, Drama, Thriller",8.1
+Lage Raho Munna Bhai,"Comedy, Drama, Romance",8.1
+Million Dollar Baby,"Drama, Sport",8.1
+Hotel Rwanda,"Biography, Drama, History",8.1
+Taegukgi hwinalrimyeo,"Action, Drama, War",8.1
+Before Sunset,"Drama, Romance",8.1
+Munna Bhai M.B.B.S.,"Comedy, Drama, Musical",8.1
+Salinui chueok,"Crime, Drama, Mystery",8.1
+Dil Chahta Hai,"Comedy, Drama, Romance",8.1
+Kill Bill: Vol. 1,"Action, Crime, Drama",8.1
+Finding Nemo,"Animation, Adventure, Comedy",8.1
+Catch Me If You Can,"Biography, Crime, Drama",8.1
+Amores perros,"Drama, Thriller",8.1
+"Monsters, Inc.","Animation, Adventure, Comedy",8.1
+"Shin seiki Evangelion Gekijô-ban: Air/Magokoro wo, kimi ni","Animation, Action, Drama",8.1
+Lagaan: Once Upon a Time in India,"Adventure, Drama, Musical",8.1
+The Sixth Sense,"Drama, Mystery, Thriller",8.1
+La leggenda del pianista sull'oceano,"Drama, Music, Romance",8.1
+The Truman Show,"Comedy, Drama",8.1
+"Crna macka, beli macor","Comedy, Crime, Romance",8.1
+The Big Lebowski,"Comedy, Crime, Sport",8.1
+Fa yeung nin wah,"Drama, Romance",8.1
+Trainspotting,Drama,8.1
+Fargo,"Crime, Drama, Thriller",8.1
+Underground,"Comedy, Drama, War",8.1
+La haine,"Crime, Drama",8.1
+Dilwale Dulhania Le Jayenge,"Drama, Romance",8.1
+Before Sunrise,"Drama, Romance",8.1
+Trois couleurs: Rouge,"Drama, Mystery, Romance",8.1
+Chung Hing sam lam,"Comedy, Crime, Drama",8.1
+Jurassic Park,"Action, Adventure, Sci-Fi",8.1
+In the Name of the Father,"Biography, Crime, Drama",8.1
+Ba wang bie ji,"Drama, Music, Romance",8.1
+Dà hóng denglong gaogao guà,"Drama, History, Romance",8.1
+Dead Poets Society,"Comedy, Drama",8.1
+Stand by Me,"Adventure, Drama",8.1
+Platoon,"Drama, War",8.1
+"Paris, Texas",Drama,8.1
+Kaze no tani no Naushika,"Animation, Adventure, Fantasy",8.1
+The Thing,"Horror, Mystery, Sci-Fi",8.1
+Pink Floyd: The Wall,"Drama, Fantasy, Music",8.1
+Fitzcarraldo,"Adventure, Drama",8.1
+Fanny och Alexander,Drama,8.1
+Blade Runner,"Action, Sci-Fi, Thriller",8.1
+The Elephant Man,"Biography, Drama",8.1
+Life of Brian,Comedy,8.1
+The Deer Hunter,"Drama, War",8.1
+Rocky,"Drama, Sport",8.1
+Network,Drama,8.1
+Barry Lyndon,"Adventure, Drama, History",8.1
+Zerkalo,"Biography, Drama",8.1
+Chinatown,"Drama, Mystery, Thriller",8.1
+Paper Moon,"Comedy, Crime, Drama",8.1
+Viskningar och rop,Drama,8.1
+Solaris,"Drama, Mystery, Sci-Fi",8.1
+Le samouraï,"Crime, Drama, Mystery",8.1
+Cool Hand Luke,"Crime, Drama",8.1
+Persona,"Drama, Thriller",8.1
+Andrei Rublev,"Biography, Drama, History",8.1
+La battaglia di Algeri,"Drama, War",8.1
+El ángel exterminador,"Drama, Fantasy",8.1
+What Ever Happened to Baby Jane?,"Drama, Horror, Thriller",8.1
+Sanjuro,"Action, Comedy, Crime",8.1
+The Man Who Shot Liberty Valance,"Drama, Western",8.1
+Ivanovo detstvo,"Drama, War",8.1
+Jungfrukällan,Drama,8.1
+Inherit the Wind,"Biography, Drama, History",8.1
+Les quatre cents coups,"Crime, Drama",8.1
+Ben-Hur,"Adventure, Drama, History",8.1
+Kakushi-toride no san-akunin,"Adventure, Drama",8.1
+Le notti di Cabiria,Drama,8.1
+Kumonosu-jô,"Drama, History",8.1
+The Bridge on the River Kwai,"Adventure, Drama, War",8.1
+On the Waterfront,"Crime, Drama, Thriller",8.1
+Le salaire de la peur,"Adventure, Drama, Thriller",8.1
+Ace in the Hole,"Drama, Film-Noir",8.1
+White Heat,"Action, Crime, Drama",8.1
+The Third Man,"Film-Noir, Mystery, Thriller",8.1
+The Red Shoes,"Drama, Music, Romance",8.1
+The Shop Around the Corner,"Comedy, Drama, Romance",8.1
+Rebecca,"Drama, Mystery, Romance",8.1
+Mr. Smith Goes to Washington,"Comedy, Drama",8.1
+Gone with the Wind,"Drama, History, Romance",8.1
+La Grande Illusion,"Drama, War",8.1
+It Happened One Night,"Comedy, Romance",8.1
+La passion de Jeanne d'Arc,"Biography, Drama, History",8.1
+The Circus,"Comedy, Romance",8.1
+Sunrise: A Song of Two Humans,"Drama, Romance",8.1
+The General,"Action, Adventure, Comedy",8.1
+Das Cabinet des Dr. Caligari,"Fantasy, Horror, Mystery",8.1
+Badhaai ho,"Comedy, Drama",8
+Togo,"Adventure, Biography, Drama",8
+Airlift,"Drama, History",8
+Bajrangi Bhaijaan,"Action, Adventure, Comedy",8
+Baby,"Action, Crime, Thriller",8
+La La Land,"Comedy, Drama, Music",8
+Lion,"Biography, Drama",8
+The Martian,"Adventure, Drama, Sci-Fi",8
+Zootopia,"Animation, Adventure, Comedy",8
+Bãhubali: The Beginning,"Action, Drama",8
+Kaguyahime no monogatari,"Animation, Adventure, Drama",8
+Wonder,"Drama, Family",8
+Gully Boy,"Drama, Music, Romance",8
+Special Chabbis,"Crime, Drama, Thriller",8
+Short Term 12,Drama,8
+Serbuan maut 2: Berandal,"Action, Crime, Thriller",8
+The Imitation Game,"Biography, Drama, Thriller",8
+Guardians of the Galaxy,"Action, Adventure, Comedy",8
+Blade Runner 2049,"Action, Drama, Mystery",8
+Her,"Drama, Romance, Sci-Fi",8
+Bohemian Rhapsody,"Biography, Drama, Music",8
+The Revenant,"Action, Adventure, Drama",8
+The Perks of Being a Wallflower,"Drama, Romance",8
+Tropa de Elite 2: O Inimigo Agora é Outro,"Action, Crime, Drama",8
+The King's Speech,"Biography, Drama, History",8
+The Help,Drama,8
+Deadpool,"Action, Adventure, Comedy",8
+Darbareye Elly,"Drama, Mystery",8
+Dev.D,"Drama, Romance",8
+Yip Man,"Action, Biography, Drama",8
+My Name Is Khan,Drama,8
+Nefes: Vatan Sagolsun,"Action, Drama, Thriller",8
+Slumdog Millionaire,"Drama, Romance",8
+Black Swan,"Drama, Thriller",8
+Tropa de Elite,"Action, Crime, Drama",8
+The Avengers,"Action, Adventure, Sci-Fi",8
+Persepolis,"Animation, Biography, Drama",8
+Dallas Buyers Club,"Biography, Drama",8
+The Pursuit of Happyness,"Biography, Drama",8
+Blood Diamond,"Adventure, Drama, Thriller",8
+The Bourne Ultimatum,"Action, Mystery, Thriller",8
+Bin-jip,"Crime, Drama, Romance",8
+Sin City,"Crime, Thriller",8
+Le scaphandre et le papillon,"Biography, Drama",8
+G.O.R.A.,"Adventure, Comedy, Sci-Fi",8
+Ratatouille,"Animation, Adventure, Comedy",8
+Casino Royale,"Action, Adventure, Thriller",8
+Kill Bill: Vol. 2,"Action, Crime, Thriller",8
+Vozvrashchenie,Drama,8
+Bom Yeoareum Gaeul Gyeoul Geurigo Bom,"Drama, Romance",8
+Mar adentro,"Biography, Drama",8
+Cinderella Man,"Biography, Drama, History",8
+Kal Ho Naa Ho,"Comedy, Drama, Musical",8
+Mou gaan dou,"Action, Crime, Drama",8
+Pirates of the Caribbean: The Curse of the Black Pearl,"Action, Adventure, Fantasy",8
+Big Fish,"Adventure, Drama, Fantasy",8
+The Incredibles,"Animation, Action, Adventure",8
+Yeopgijeogin geunyeo,"Comedy, Drama, Romance",8
+Dogville,"Crime, Drama",8
+Vizontele,"Comedy, Drama",8
+Donnie Darko,"Drama, Mystery, Sci-Fi",8
+Magnolia,Drama,8
+Dancer in the Dark,"Crime, Drama, Musical",8
+The Straight Story,"Biography, Drama",8
+Pâfekuto burû,"Animation, Crime, Mystery",8
+Festen,Drama,8
+Central do Brasil,Drama,8
+The Iron Giant,"Animation, Action, Adventure",8
+Knockin' on Heaven's Door,"Action, Crime, Comedy",8
+Sling Blade,Drama,8
+Secrets & Lies,"Comedy, Drama",8
+Twelve Monkeys,"Mystery, Sci-Fi, Thriller",8
+Kôkaku Kidôtai,"Animation, Action, Crime",8
+The Nightmare Before Christmas,"Animation, Family, Fantasy",8
+Groundhog Day,"Comedy, Fantasy, Romance",8
+Bound by Honor,"Crime, Drama",8
+Scent of a Woman,Drama,8
+Aladdin,"Animation, Adventure, Comedy",8
+JFK,"Drama, History, Thriller",8
+Beauty and the Beast,"Animation, Family, Fantasy",8
+Dances with Wolves,"Adventure, Drama, Western",8
+Do the Right Thing,"Comedy, Drama",8
+Rain Man,Drama,8
+Akira,"Animation, Action, Sci-Fi",8
+The Princess Bride,"Adventure, Family, Fantasy",8
+Der Himmel über Berlin,"Drama, Fantasy, Romance",8
+Au revoir les enfants,"Drama, War",8
+Tenkû no shiro Rapyuta,"Animation, Adventure, Drama",8
+The Terminator,"Action, Sci-Fi",8
+Gandhi,"Biography, Drama, History",8
+Kagemusha,"Drama, History, War",8
+Being There,"Comedy, Drama",8
+Annie Hall,"Comedy, Romance",8
+Jaws,"Adventure, Thriller",8
+Dog Day Afternoon,"Biography, Crime, Drama",8
+Young Frankenstein,Comedy,8
+Papillon,"Biography, Crime, Drama",8
+The Exorcist,Horror,8
+Sleuth,"Mystery, Thriller",8
+The Last Picture Show,"Drama, Romance",8
+Fiddler on the Roof,"Drama, Family, Musical",8
+Il conformista,Drama,8
+Butch Cassidy and the Sundance Kid,"Biography, Crime, Drama",8
+Rosemary's Baby,"Drama, Horror",8
+Planet of the Apes,"Adventure, Sci-Fi",8
+The Graduate,"Comedy, Drama, Romance",8
+Who's Afraid of Virginia Woolf?,Drama,8
+The Sound of Music,"Biography, Drama, Family",8
+Doctor Zhivago,"Drama, Romance, War",8
+Per un pugno di dollari,"Action, Drama, Western",8
+8½,Drama,8
+Vivre sa vie: Film en douze tableaux,Drama,8
+The Hustler,"Drama, Sport",8
+La dolce vita,"Comedy, Drama",8
+Rio Bravo,"Action, Drama, Western",8
+Anatomy of a Murder,"Crime, Drama, Mystery",8
+Touch of Evil,"Crime, Drama, Film-Noir",8
+Cat on a Hot Tin Roof,Drama,8
+Sweet Smell of Success,"Drama, Film-Noir",8
+The Killing,"Crime, Drama, Film-Noir",8
+The Night of the Hunter,"Crime, Drama, Film-Noir",8
+La Strada,Drama,8
+Les diaboliques,"Crime, Drama, Horror",8
+Stalag 17,"Comedy, Drama, War",8
+Roman Holiday,"Comedy, Romance",8
+A Streetcar Named Desire,Drama,8
+In a Lonely Place,"Drama, Film-Noir, Mystery",8
+Kind Hearts and Coronets,"Comedy, Crime",8
+Rope,"Crime, Drama, Mystery",8
+Out of the Past,"Crime, Drama, Film-Noir",8
+Brief Encounter,"Drama, Romance",8
+Laura,"Drama, Film-Noir, Mystery",8
+The Best Years of Our Lives,"Drama, Romance, War",8
+Arsenic and Old Lace,"Comedy, Crime, Thriller",8
+The Maltese Falcon,"Film-Noir, Mystery",8
+The Grapes of Wrath,"Drama, History",8
+The Wizard of Oz,"Adventure, Family, Fantasy",8
+La règle du jeu,"Comedy, Drama",8
+The Thin Man,"Comedy, Crime, Mystery",8
+All Quiet on the Western Front,"Drama, War",8
+Bronenosets Potemkin,"Drama, History, Thriller",8
+Knives Out,"Comedy, Crime, Drama",7.9
+Dil Bechara,"Comedy, Drama, Romance",7.9
+Manbiki kazoku,"Crime, Drama",7.9
+Marriage Story,"Comedy, Drama, Romance",7.9
+Call Me by Your Name,"Drama, Romance",7.9
+"I, Daniel Blake",Drama,7.9
+Isle of Dogs,"Animation, Adventure, Comedy",7.9
+Hunt for the Wilderpeople,"Adventure, Comedy, Drama",7.9
+Captain Fantastic,"Comedy, Drama",7.9
+Sing Street,"Comedy, Drama, Music",7.9
+Thor: Ragnarok,"Action, Adventure, Comedy",7.9
+Nightcrawler,"Crime, Drama, Thriller",7.9
+Jojo Rabbit,"Comedy, Drama, War",7.9
+Arrival,"Drama, Sci-Fi",7.9
+Star Wars: Episode VII - The Force Awakens,"Action, Adventure, Sci-Fi",7.9
+Before Midnight,"Drama, Romance",7.9
+X-Men: Days of Future Past,"Action, Adventure, Sci-Fi",7.9
+Bir Zamanlar Anadolu'da,"Crime, Drama",7.9
+The Artist,"Comedy, Drama, Romance",7.9
+Edge of Tomorrow,"Action, Adventure, Sci-Fi",7.9
+Amour,"Drama, Romance",7.9
+The Irishman,"Biography, Crime, Drama",7.9
+Un prophète,"Crime, Drama",7.9
+Moon,"Drama, Mystery, Sci-Fi",7.9
+Låt den rätte komma in,"Crime, Drama, Fantasy",7.9
+District 9,"Action, Sci-Fi, Thriller",7.9
+The Wrestler,"Drama, Sport",7.9
+Jab We Met,"Comedy, Drama, Romance",7.9
+Boyhood,Drama,7.9
+"4 luni, 3 saptamâni si 2 zile",Drama,7.9
+Star Trek,"Action, Adventure, Sci-Fi",7.9
+In Bruges,"Comedy, Crime, Drama",7.9
+The Man from Earth,"Drama, Fantasy, Mystery",7.9
+Letters from Iwo Jima,"Action, Adventure, Drama",7.9
+The Fall,"Adventure, Drama, Fantasy",7.9
+Life of Pi,"Adventure, Drama, Fantasy",7.9
+Fantastic Mr. Fox,"Animation, Adventure, Comedy",7.9
+C.R.A.Z.Y.,"Comedy, Drama",7.9
+Les choristes,"Drama, Music",7.9
+Iron Man,"Action, Adventure, Sci-Fi",7.9
+Shaun of the Dead,"Comedy, Horror",7.9
+Gegen die Wand,"Drama, Romance",7.9
+Mystic River,"Crime, Drama, Mystery",7.9
+Harry Potter and the Prisoner of Azkaban,"Adventure, Family, Fantasy",7.9
+Ying xiong,"Action, Adventure, History",7.9
+Hable con ella,"Drama, Mystery, Romance",7.9
+No Man's Land,"Comedy, Drama, War",7.9
+Cowboy Bebop: Tengoku no tobira,"Animation, Action, Crime",7.9
+The Bourne Identity,"Action, Mystery, Thriller",7.9
+Nueve reinas,"Crime, Drama, Thriller",7.9
+Children of Men,"Adventure, Drama, Sci-Fi",7.9
+Almost Famous,"Adventure, Comedy, Drama",7.9
+Mulholland Dr.,"Drama, Mystery, Thriller",7.9
+Toy Story 2,"Animation, Adventure, Comedy",7.9
+Boogie Nights,Drama,7.9
+Mimi wo sumaseba,"Animation, Drama, Family",7.9
+Once Were Warriors,"Crime, Drama",7.9
+True Romance,"Crime, Drama, Romance",7.9
+Trois couleurs: Bleu,"Drama, Music, Mystery",7.9
+Jûbê ninpûchô,"Animation, Action, Adventure",7.9
+Carlito's Way,"Crime, Drama, Thriller",7.9
+Edward Scissorhands,"Drama, Fantasy, Romance",7.9
+My Left Foot: The Story of Christy Brown,"Biography, Drama",7.9
+Crimes and Misdemeanors,"Comedy, Drama",7.9
+The Untouchables,"Crime, Drama, Thriller",7.9
+Hannah and Her Sisters,"Comedy, Drama",7.9
+Brazil,"Drama, Sci-Fi",7.9
+This Is Spinal Tap,"Comedy, Music",7.9
+A Christmas Story,"Comedy, Family",7.9
+The Blues Brothers,"Action, Adventure, Comedy",7.9
+Manhattan,"Comedy, Drama, Romance",7.9
+All That Jazz,"Drama, Music, Musical",7.9
+Dawn of the Dead,"Action, Adventure, Horror",7.9
+All the President's Men,"Biography, Drama, History",7.9
+La montaña sagrada,"Adventure, Drama, Fantasy",7.9
+Amarcord,"Comedy, Drama, Family",7.9
+Le charme discret de la bourgeoisie,Comedy,7.9
+"Aguirre, der Zorn Gottes","Action, Adventure, Biography",7.9
+Harold and Maude,"Comedy, Drama, Romance",7.9
+Patton,"Biography, Drama, War",7.9
+The Wild Bunch,"Action, Adventure, Western",7.9
+Night of the Living Dead,"Horror, Thriller",7.9
+The Lion in Winter,"Biography, Drama, History",7.9
+In the Heat of the Night,"Crime, Drama, Mystery",7.9
+Charade,"Comedy, Mystery, Romance",7.9
+The Manchurian Candidate,"Drama, Thriller",7.9
+Spartacus,"Adventure, Biography, Drama",7.9
+L'avventura,"Drama, Mystery",7.9
+Hiroshima mon amour,"Drama, Romance",7.9
+The Ten Commandments,"Adventure, Drama",7.9
+The Searchers,"Adventure, Drama, Western",7.9
+East of Eden,Drama,7.9
+High Noon,"Drama, Thriller, Western",7.9
+Strangers on a Train,"Crime, Film-Noir, Thriller",7.9
+Harvey,"Comedy, Drama, Fantasy",7.9
+Miracle on 34th Street,"Comedy, Drama, Family",7.9
+Notorious,"Drama, Film-Noir, Romance",7.9
+The Big Sleep,"Crime, Film-Noir, Mystery",7.9
+The Lost Weekend,"Drama, Film-Noir",7.9
+The Philadelphia Story,"Comedy, Romance",7.9
+His Girl Friday,"Comedy, Drama, Romance",7.9
+The Adventures of Robin Hood,"Action, Adventure, Romance",7.9
+A Night at the Opera,"Comedy, Music, Musical",7.9
+King Kong,"Adventure, Horror, Sci-Fi",7.9
+Freaks,"Drama, Horror",7.9
+Nosferatu,"Fantasy, Horror",7.9
+The Gentlemen,"Action, Comedy, Crime",7.8
+Raazi,"Action, Drama, Thriller",7.8
+Sound of Metal,"Drama, Music",7.8
+Forushande,Drama,7.8
+Dunkirk,"Action, Drama, History",7.8
+Perfetti sconosciuti,"Comedy, Drama",7.8
+Hidden Figures,"Biography, Drama, History",7.8
+Paddington 2,"Adventure, Comedy, Family",7.8
+Udta Punjab,"Action, Crime, Drama",7.8
+Kubo and the Two Strings,"Animation, Action, Adventure",7.8
+M.S. Dhoni: The Untold Story,"Biography, Drama, Sport",7.8
+Manchester by the Sea,Drama,7.8
+Under sandet,"Drama, History, War",7.8
+Rogue One,"Action, Adventure, Sci-Fi",7.8
+Captain America: Civil War,"Action, Adventure, Sci-Fi",7.8
+The Hateful Eight,"Crime, Drama, Mystery",7.8
+Little Women,"Drama, Romance",7.8
+Loving Vincent,"Animation, Biography, Crime",7.8
+Pride,"Biography, Comedy, Drama",7.8
+Le passé,"Drama, Mystery",7.8
+La grande bellezza,Drama,7.8
+The Lunchbox,"Drama, Romance",7.8
+Vicky Donor,"Comedy, Romance",7.8
+Big Hero 6,"Animation, Action, Adventure",7.8
+About Time,"Comedy, Drama, Fantasy",7.8
+English Vinglish,"Comedy, Drama, Family",7.8
+Kaze tachinu,"Animation, Biography, Drama",7.8
+Toy Story 4,"Animation, Adventure, Comedy",7.8
+La migliore offerta,"Crime, Drama, Mystery",7.8
+Moonrise Kingdom,"Comedy, Drama, Romance",7.8
+How to Train Your Dragon 2,"Animation, Action, Adventure",7.8
+The Big Short,"Biography, Comedy, Drama",7.8
+Kokuhaku,"Drama, Thriller",7.8
+Ang-ma-reul bo-at-da,"Action, Crime, Drama",7.8
+The Girl with the Dragon Tattoo,"Crime, Drama, Mystery",7.8
+Captain Phillips,"Adventure, Biography, Crime",7.8
+Ajeossi,"Action, Crime, Drama",7.8
+Straight Outta Compton,"Biography, Drama, History",7.8
+Madeo,"Crime, Drama, Mystery",7.8
+Chugyeokja,"Action, Crime, Thriller",7.8
+The Hobbit: The Desolation of Smaug,"Adventure, Fantasy",7.8
+Das weiße Band - Eine deutsche Kindergeschichte,"Drama, History, Mystery",7.8
+Män som hatar kvinnor,"Crime, Drama, Mystery",7.8
+The Trial of the Chicago 7,"Drama, History, Thriller",7.8
+Druk,"Comedy, Drama",7.8
+The Fighter,"Biography, Drama, Sport",7.8
+Taken,"Action, Thriller",7.8
+The Boy in the Striped Pyjamas,"Drama, History, War",7.8
+Once,"Drama, Music, Romance",7.8
+The Hobbit: An Unexpected Journey,"Adventure, Fantasy",7.8
+Auf der anderen Seite,Drama,7.8
+Atonement,"Drama, Mystery, Romance",7.8
+Drive,"Crime, Drama",7.8
+American Gangster,"Biography, Crime, Drama",7.8
+Avatar,"Action, Adventure, Fantasy",7.8
+Mr. Nobody,"Drama, Fantasy, Romance",7.8
+Apocalypto,"Action, Adventure, Drama",7.8
+Little Miss Sunshine,"Comedy, Drama",7.8
+Hot Fuzz,"Action, Comedy, Mystery",7.8
+The Curious Case of Benjamin Button,"Drama, Fantasy, Romance",7.8
+Veer-Zaara,"Drama, Family, Musical",7.8
+Adams æbler,"Comedy, Crime, Drama",7.8
+Pride & Prejudice,"Drama, Romance",7.8
+The World's Fastest Indian,"Biography, Drama, Sport",7.8
+Tôkyô goddofâzâzu,"Animation, Adventure, Comedy",7.8
+Serenity,"Action, Adventure, Sci-Fi",7.8
+Walk the Line,"Biography, Drama, Music",7.8
+Ondskan,Drama,7.8
+The Notebook,"Drama, Romance",7.8
+Diarios de motocicleta,"Adventure, Biography, Drama",7.8
+Lilja 4-ever,"Crime, Drama",7.8
+Les triplettes de Belleville,"Animation, Comedy, Drama",7.8
+Gongdong gyeongbi guyeok JSA,"Action, Drama, Thriller",7.8
+The Count of Monte Cristo,"Action, Adventure, Drama",7.8
+Waking Life,"Animation, Drama, Fantasy",7.8
+Remember the Titans,"Biography, Drama, Sport",7.8
+Wo hu cang long,"Action, Adventure, Fantasy",7.8
+Todo sobre mi madre,Drama,7.8
+Cast Away,"Adventure, Drama, Romance",7.8
+The Boondock Saints,"Action, Crime, Thriller",7.8
+The Insider,"Biography, Drama, Thriller",7.8
+October Sky,"Biography, Drama, Family",7.8
+Shrek,"Animation, Adventure, Comedy",7.8
+Titanic,"Drama, Romance",7.8
+Hana-bi,"Crime, Drama, Romance",7.8
+Gattaca,"Drama, Sci-Fi, Thriller",7.8
+The Game,"Action, Drama, Mystery",7.8
+Breaking the Waves,Drama,7.8
+Ed Wood,"Biography, Comedy, Drama",7.8
+What's Eating Gilbert Grape,Drama,7.8
+Tombstone,"Action, Biography, Drama",7.8
+The Sandlot,"Comedy, Drama, Family",7.8
+The Remains of the Day,"Drama, Romance",7.8
+Naked,"Comedy, Drama",7.8
+The Fugitive,"Action, Crime, Drama",7.8
+A Bronx Tale,"Crime, Drama, Romance",7.8
+Batman: Mask of the Phantasm,"Animation, Action, Crime",7.8
+Lat sau san taam,"Action, Crime, Thriller",7.8
+Night on Earth,"Comedy, Drama",7.8
+La double vie de Véronique,"Drama, Fantasy, Music",7.8
+Boyz n the Hood,"Crime, Drama",7.8
+Misery,"Drama, Thriller",7.8
+Awakenings,"Biography, Drama",7.8
+Majo no takkyûbin,"Animation, Adventure, Drama",7.8
+Glory,"Biography, Drama, History",7.8
+Dip huet seung hung,"Action, Crime, Drama",7.8
+Back to the Future Part II,"Adventure, Comedy, Sci-Fi",7.8
+Mississippi Burning,"Crime, Drama, History",7.8
+Predator,"Action, Adventure, Sci-Fi",7.8
+Evil Dead II,"Action, Comedy, Fantasy",7.8
+Ferris Bueller's Day Off,Comedy,7.8
+Down by Law,"Comedy, Crime, Drama",7.8
+The Goonies,"Adventure, Comedy, Family",7.8
+The Color Purple,Drama,7.8
+The Breakfast Club,"Comedy, Drama",7.8
+The Killing Fields,"Biography, Drama, History",7.8
+Ghostbusters,"Action, Comedy, Fantasy",7.8
+The Right Stuff,"Adventure, Biography, Drama",7.8
+The King of Comedy,"Comedy, Crime, Drama",7.8
+E.T. the Extra-Terrestrial,"Family, Sci-Fi",7.8
+Kramer vs. Kramer,Drama,7.8
+Days of Heaven,"Drama, Romance",7.8
+The Outlaw Josey Wales,Western,7.8
+The Man Who Would Be King,"Adventure, History, War",7.8
+The Conversation,"Drama, Mystery, Thriller",7.8
+La planète sauvage,"Animation, Sci-Fi",7.8
+The Day of the Jackal,"Crime, Drama, Thriller",7.8
+Badlands,"Action, Crime, Drama",7.8
+Cabaret,"Drama, Music, Musical",7.8
+Willy Wonka & the Chocolate Factory,"Family, Fantasy, Musical",7.8
+Midnight Cowboy,Drama,7.8
+Wait Until Dark,Thriller,7.8
+Guess Who's Coming to Dinner,"Comedy, Drama",7.8
+Bonnie and Clyde,"Action, Biography, Crime",7.8
+My Fair Lady,"Drama, Family, Musical",7.8
+Mary Poppins,"Comedy, Family, Fantasy",7.8
+The Longest Day,"Action, Drama, History",7.8
+Jules et Jim,"Drama, Romance",7.8
+The Innocents,Horror,7.8
+À bout de souffle,"Crime, Drama",7.8
+Red River,"Action, Adventure, Drama",7.8
+Key Largo,"Action, Crime, Drama",7.8
+To Have and Have Not,"Adventure, Comedy, Film-Noir",7.8
+Shadow of a Doubt,"Film-Noir, Thriller",7.8
+Stagecoach,"Adventure, Drama, Western",7.8
+The Lady Vanishes,"Mystery, Thriller",7.8
+Bringing Up Baby,"Comedy, Family, Romance",7.8
+Bride of Frankenstein,"Drama, Horror, Sci-Fi",7.8
+Duck Soup,"Comedy, Musical, War",7.8
+Scarface: The Shame of the Nation,"Action, Crime, Drama",7.8
+Frankenstein,"Drama, Horror, Sci-Fi",7.8
+Roma,Drama,7.7
+God's Own Country,"Drama, Romance",7.7
+Deadpool 2,"Action, Adventure, Comedy",7.7
+Wind River,"Crime, Drama, Mystery",7.7
+Get Out,"Horror, Mystery, Thriller",7.7
+Mission: Impossible - Fallout,"Action, Adventure, Thriller",7.7
+En man som heter Ove,"Comedy, Drama, Romance",7.7
+What We Do in the Shadows,"Comedy, Horror",7.7
+Omoide no Mânî,"Animation, Drama, Family",7.7
+The Theory of Everything,"Biography, Drama, Romance",7.7
+Kingsman: The Secret Service,"Action, Adventure, Comedy",7.7
+The Fault in Our Stars,"Drama, Romance",7.7
+Me and Earl and the Dying Girl,"Comedy, Drama",7.7
+Birdman or (The Unexpected Virtue of Ignorance),"Comedy, Drama",7.7
+La vie d'Adèle,"Drama, Romance",7.7
+Kai po che!,"Drama, Sport",7.7
+The Broken Circle Breakdown,"Drama, Music, Romance",7.7
+Captain America: The Winter Soldier,"Action, Adventure, Sci-Fi",7.7
+Rockstar,"Drama, Music, Musical",7.7
+Nebraska,"Adventure, Comedy, Drama",7.7
+Wreck-It Ralph,"Animation, Adventure, Comedy",7.7
+Le Petit Prince,"Animation, Adventure, Drama",7.7
+Detachment,Drama,7.7
+Midnight in Paris,"Comedy, Fantasy, Romance",7.7
+The Lego Movie,"Animation, Action, Adventure",7.7
+Gravity,"Drama, Sci-Fi, Thriller",7.7
+Star Trek Into Darkness,"Action, Adventure, Sci-Fi",7.7
+Beasts of No Nation,"Drama, War",7.7
+The Social Network,"Biography, Drama",7.7
+X: First Class,"Action, Adventure, Sci-Fi",7.7
+The Hangover,Comedy,7.7
+Skyfall,"Action, Adventure, Thriller",7.7
+Silver Linings Playbook,"Comedy, Drama, Romance",7.7
+Argo,"Biography, Drama, Thriller",7.7
+(500) Days of Summer,"Comedy, Drama, Romance",7.7
+Harry Potter and the Deathly Hallows: Part 1,"Adventure, Family, Fantasy",7.7
+Gake no ue no Ponyo,"Animation, Adventure, Comedy",7.7
+Frost/Nixon,"Biography, Drama, History",7.7
+Papurika,"Animation, Drama, Fantasy",7.7
+Changeling,"Biography, Crime, Drama",7.7
+Flipped,"Comedy, Drama, Romance",7.7
+Toki o kakeru shôjo,"Animation, Adventure, Comedy",7.7
+Death Note: Desu nôto,"Crime, Drama, Fantasy",7.7
+This Is England,"Crime, Drama",7.7
+Ex Machina,"Drama, Sci-Fi, Thriller",7.7
+Efter brylluppet,Drama,7.7
+The Last King of Scotland,"Biography, Drama, History",7.7
+Zodiac,"Crime, Drama, Mystery",7.7
+Lucky Number Slevin,"Action, Crime, Drama",7.7
+Joyeux Noël,"Drama, History, Music",7.7
+Control,"Biography, Drama, Music",7.7
+Tangled,"Animation, Adventure, Comedy",7.7
+Zwartboek,"Drama, Thriller, War",7.7
+Brokeback Mountain,"Drama, Romance",7.7
+3:10 to Yuma,"Action, Crime, Drama",7.7
+Crash,"Crime, Drama, Thriller",7.7
+Kung fu,"Action, Comedy, Fantasy",7.7
+The Bourne Supremacy,"Action, Mystery, Thriller",7.7
+The Machinist,"Drama, Thriller",7.7
+Ray,"Biography, Drama, Music",7.7
+Lost in Translation,"Comedy, Drama",7.7
+Harry Potter and the Goblet of Fire,"Adventure, Family, Fantasy",7.7
+Man on Fire,"Action, Crime, Drama",7.7
+Coraline,"Animation, Drama, Family",7.7
+The Last Samurai,"Action, Drama",7.7
+The Magdalene Sisters,Drama,7.7
+Good Bye Lenin!,"Comedy, Drama, Romance",7.7
+In America,Drama,7.7
+I Am Sam,Drama,7.7
+Adaptation.,"Comedy, Drama",7.7
+Black Hawk Down,"Drama, History, War",7.7
+Road to Perdition,"Crime, Drama, Thriller",7.7
+Das Experiment,"Drama, Thriller",7.7
+Billy Elliot,"Drama, Music",7.7
+Hedwig and the Angry Inch,"Comedy, Drama, Music",7.7
+Ocean's Eleven,"Crime, Thriller",7.7
+Vampire Hunter D: Bloodlust,"Animation, Action, Fantasy",7.7
+"O Brother, Where Art Thou?","Adventure, Comedy, Crime",7.7
+Interstate 60: Episodes of the Road,"Adventure, Comedy, Drama",7.7
+"South Park: Bigger, Longer & Uncut","Animation, Comedy, Fantasy",7.7
+Office Space,Comedy,7.7
+Happiness,"Comedy, Drama",7.7
+Training Day,"Crime, Drama, Thriller",7.7
+Rushmore,"Comedy, Drama, Romance",7.7
+Abre los ojos,"Drama, Mystery, Sci-Fi",7.7
+Being John Malkovich,"Comedy, Drama, Fantasy",7.7
+As Good as It Gets,"Comedy, Drama, Romance",7.7
+The Fifth Element,"Action, Adventure, Sci-Fi",7.7
+Le dîner de cons,Comedy,7.7
+Donnie Brasco,"Biography, Crime, Drama",7.7
+Shine,"Biography, Drama, Music",7.7
+Primal Fear,"Crime, Drama, Mystery",7.7
+Hamlet,Drama,7.7
+A Little Princess,"Drama, Family, Fantasy",7.7
+Do lok tin si,"Comedy, Crime, Drama",7.7
+Il postino,"Biography, Comedy, Drama",7.7
+Clerks,Comedy,7.7
+Short Cuts,"Comedy, Drama",7.7
+Philadelphia,Drama,7.7
+The Muppet Christmas Carol,"Comedy, Drama, Family",7.7
+Malcolm X,"Biography, Drama, History",7.7
+The Last of the Mohicans,"Action, Adventure, Drama",7.7
+Kurenai no buta,"Animation, Adventure, Comedy",7.7
+Glengarry Glen Ross,"Crime, Drama, Mystery",7.7
+A Few Good Men,"Drama, Thriller",7.7
+Fried Green Tomatoes,Drama,7.7
+Barton Fink,"Comedy, Drama, Thriller",7.7
+Miller's Crossing,"Crime, Drama, Thriller",7.7
+Who Framed Roger Rabbit,"Animation, Adventure, Comedy",7.7
+Spoorloos,"Mystery, Thriller",7.7
+Withnail & I,"Comedy, Drama",7.7
+The Last Emperor,"Biography, Drama, History",7.7
+Empire of the Sun,"Action, Drama, History",7.7
+Der Name der Rose,"Crime, Drama, Mystery",7.7
+Blue Velvet,"Drama, Mystery, Thriller",7.7
+The Purple Rose of Cairo,"Comedy, Fantasy, Romance",7.7
+After Hours,"Comedy, Crime, Drama",7.7
+Zelig,Comedy,7.7
+The Verdict,Drama,7.7
+Star Trek II: The Wrath of Khan,"Action, Adventure, Sci-Fi",7.7
+First Blood,"Action, Adventure",7.7
+Ordinary People,Drama,7.7
+Airplane!,Comedy,7.7
+Rupan sansei: Kariosutoro no shiro,"Animation, Adventure, Family",7.7
+Halloween,"Horror, Thriller",7.7
+Le locataire,"Drama, Thriller",7.7
+Love and Death,"Comedy, War",7.7
+The Taking of Pelham One Two Three,"Action, Crime, Thriller",7.7
+Blazing Saddles,"Comedy, Western",7.7
+Serpico,"Biography, Crime, Drama",7.7
+Enter the Dragon,"Action, Crime, Drama",7.7
+Deliverance,"Adventure, Drama, Thriller",7.7
+The French Connection,"Action, Crime, Drama",7.7
+Dirty Harry,"Action, Crime, Thriller",7.7
+Where Eagles Dare,"Action, Adventure, War",7.7
+The Odd Couple,Comedy,7.7
+The Dirty Dozen,"Action, Adventure, War",7.7
+Belle de jour,"Drama, Romance",7.7
+A Man for All Seasons,"Biography, Drama, History",7.7
+Repulsion,"Drama, Horror, Thriller",7.7
+Zulu,"Drama, History, War",7.7
+Goldfinger,"Action, Adventure, Thriller",7.7
+The Birds,"Drama, Horror, Mystery",7.7
+Cape Fear,"Drama, Thriller",7.7
+Peeping Tom,"Drama, Horror, Thriller",7.7
+The Magnificent Seven,"Action, Adventure, Western",7.7
+Les yeux sans visage,"Drama, Horror",7.7
+Invasion of the Body Snatchers,"Drama, Horror, Sci-Fi",7.7
+Rebel Without a Cause,Drama,7.7
+The Ladykillers,"Comedy, Crime",7.7
+Sabrina,"Comedy, Drama, Romance",7.7
+The Quiet Man,"Comedy, Drama, Romance",7.7
+The Day the Earth Stood Still,"Drama, Sci-Fi",7.7
+The African Queen,"Adventure, Drama, Romance",7.7
+Gilda,"Drama, Film-Noir, Romance",7.7
+Fantasia,"Animation, Family, Fantasy",7.7
+The Invisible Man,"Horror, Sci-Fi",7.7
+Dark Waters,"Biography, Drama, History",7.6
+Searching,"Drama, Mystery, Thriller",7.6
+Once Upon a Time... in Hollywood,"Comedy, Drama",7.6
+Nelyubov,Drama,7.6
+The Florida Project,Drama,7.6
+Just Mercy,"Biography, Crime, Drama",7.6
+Gifted,Drama,7.6
+The Peanut Butter Falcon,"Adventure, Comedy, Drama",7.6
+Victoria,"Crime, Drama, Romance",7.6
+Mustang,Drama,7.6
+Guardians of the Galaxy Vol. 2,"Action, Adventure, Comedy",7.6
+Baby Driver,"Action, Crime, Drama",7.6
+Only the Brave,"Action, Biography, Drama",7.6
+Bridge of Spies,"Drama, History, Thriller",7.6
+Incredibles 2,"Animation, Action, Adventure",7.6
+Moana,"Animation, Adventure, Comedy",7.6
+Sicario,"Action, Crime, Drama",7.6
+Creed,"Drama, Sport",7.6
+Leviafan,"Crime, Drama",7.6
+Hell or High Water,"Action, Crime, Drama",7.6
+Philomena,"Biography, Comedy, Drama",7.6
+Dawn of the Planet of the Apes,"Action, Adventure, Drama",7.6
+El cuerpo,"Mystery, Thriller",7.6
+Serbuan maut,"Action, Thriller",7.6
+End of Watch,"Action, Crime, Drama",7.6
+Kari-gurashi no Arietti,"Animation, Adventure, Family",7.6
+A Star Is Born,"Drama, Music, Romance",7.6
+True Grit,"Drama, Western",7.6
+Hævnen,"Drama, Romance",7.6
+Despicable Me,"Animation, Comedy, Crime",7.6
+50/50,"Comedy, Drama, Romance",7.6
+Kick-Ass,"Action, Comedy, Crime",7.6
+Celda 211,"Action, Adventure, Crime",7.6
+Moneyball,"Biography, Drama, Sport",7.6
+La piel que habito,"Drama, Horror, Thriller",7.6
+Zombieland,"Adventure, Comedy, Fantasy",7.6
+Die Welle,"Drama, Thriller",7.6
+Sherlock Holmes,"Action, Adventure, Mystery",7.6
+The Blind Side,"Biography, Drama, Sport",7.6
+The Visitor,Drama,7.6
+Seven Pounds,Drama,7.6
+Eastern Promises,"Action, Crime, Drama",7.6
+Stardust,"Adventure, Family, Fantasy",7.6
+The Secret of Kells,"Animation, Adventure, Family",7.6
+Inside Man,"Crime, Drama, Mystery",7.6
+Gone Baby Gone,"Crime, Drama, Mystery",7.6
+La Vie En Rose,"Biography, Drama, Music",7.6
+Huo Yuan Jia,"Action, Biography, Drama",7.6
+The Illusionist,"Drama, Fantasy, Mystery",7.6
+Dead Man's Shoes,"Crime, Drama, Thriller",7.6
+Harry Potter and the Half-Blood Prince,"Action, Adventure, Family",7.6
+300,"Action, Drama",7.6
+Match Point,"Drama, Romance, Thriller",7.6
+Watchmen,"Action, Drama, Mystery",7.6
+Lord of War,"Action, Crime, Drama",7.6
+Saw,"Horror, Mystery, Thriller",7.6
+"Synecdoche, New York",Drama,7.6
+Mysterious Skin,Drama,7.6
+Jeux d'enfants,"Comedy, Drama, Romance",7.6
+Un long dimanche de fiançailles,"Drama, Mystery, Romance",7.6
+The Station Agent,"Comedy, Drama",7.6
+21 Grams,"Crime, Drama, Thriller",7.6
+Boksuneun naui geot,"Crime, Drama, Thriller",7.6
+Finding Neverland,"Biography, Drama, Family",7.6
+25th Hour,Drama,7.6
+The Butterfly Effect,"Drama, Sci-Fi, Thriller",7.6
+28 Days Later...,"Drama, Horror, Sci-Fi",7.6
+Batoru rowaiaru,"Action, Adventure, Drama",7.6
+The Royal Tenenbaums,"Comedy, Drama",7.6
+Y tu mamá también,Drama,7.6
+Harry Potter and the Sorcerer's Stone,"Adventure, Family, Fantasy",7.6
+The Others,"Horror, Mystery, Thriller",7.6
+Blow,"Biography, Crime, Drama",7.6
+Enemy at the Gates,"Drama, History, War",7.6
+Minority Report,"Action, Crime, Mystery",7.6
+The Hurricane,"Biography, Drama, Sport",7.6
+American Psycho,"Comedy, Crime, Drama",7.6
+Lola rennt,"Crime, Drama, Thriller",7.6
+The Thin Red Line,"Drama, War",7.6
+Mulan,"Animation, Adventure, Family",7.6
+Fear and Loathing in Las Vegas,"Adventure, Comedy, Drama",7.6
+Funny Games,"Crime, Drama, Thriller",7.6
+Dark City,"Mystery, Sci-Fi, Thriller",7.6
+Sleepers,"Crime, Drama, Thriller",7.6
+Lost Highway,"Mystery, Thriller",7.6
+Sense and Sensibility,"Drama, Romance",7.6
+Die Hard: With a Vengeance,"Action, Adventure, Thriller",7.6
+Dead Man,"Adventure, Drama, Fantasy",7.6
+The Bridges of Madison County,"Drama, Romance",7.6
+Apollo 13,"Adventure, Drama, History",7.6
+Trois couleurs: Blanc,"Comedy, Drama, Romance",7.6
+Falling Down,"Action, Crime, Drama",7.6
+Dazed and Confused,Comedy,7.6
+My Cousin Vinny,"Comedy, Crime",7.6
+Omohide poro poro,"Animation, Drama, Romance",7.6
+Delicatessen,"Comedy, Crime",7.6
+Home Alone,"Comedy, Family",7.6
+The Godfather: Part III,"Crime, Drama",7.6
+When Harry Met Sally...,"Comedy, Drama, Romance",7.6
+The Little Mermaid,"Animation, Family, Fantasy",7.6
+The Naked Gun: From the Files of Police Squad!,"Comedy, Crime",7.6
+"Planes, Trains & Automobiles","Comedy, Drama",7.6
+Lethal Weapon,"Action, Crime, Thriller",7.6
+Blood Simple,"Crime, Drama, Thriller",7.6
+On Golden Pond,Drama,7.6
+Mad Max 2,"Action, Adventure, Sci-Fi",7.6
+The Warriors,"Action, Crime, Thriller",7.6
+The Muppet Movie,"Adventure, Comedy, Family",7.6
+Escape from Alcatraz,"Action, Biography, Crime",7.6
+Watership Down,"Animation, Adventure, Drama",7.6
+Midnight Express,"Biography, Crime, Drama",7.6
+Close Encounters of the Third Kind,"Drama, Sci-Fi",7.6
+The Long Goodbye,"Comedy, Crime, Drama",7.6
+Giù la testa,"Drama, War, Western",7.6
+Kelly's Heroes,"Adventure, Comedy, War",7.6
+The Jungle Book,"Animation, Adventure, Family",7.6
+Blowup,"Drama, Mystery, Thriller",7.6
+A Hard Day's Night,"Comedy, Music, Musical",7.6
+Breakfast at Tiffany's,"Comedy, Drama, Romance",7.6
+Giant,"Drama, Western",7.6
+From Here to Eternity,"Drama, Romance, War",7.6
+Lifeboat,"Drama, War",7.6
+The 39 Steps,"Crime, Mystery, Thriller",7.6
